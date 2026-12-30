@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/zhaba.png" width="100%" alt="Aleksandr (Zhaba) · Backend Developer. A toad writes code on a lily pad at night.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/zhaba.png">
+    <img src="assets/zhaba-typing.gif" width="100%" alt="Aleksandr (Zhaba) · Backend Developer. A toad writes code on a lily pad at night.">
+  </picture>
 </p>
 
 <p align="center">
